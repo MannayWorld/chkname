@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --radius: 0.625rem;
+  --accent-100: oklch(63.5% 0.18 38);
+  --accent-200: oklch(58% 0.19 35);
+  --accent-300: oklch(52% 0.17 32);
+  --dark-base-primary: oklch(3% 0 0);
+  --dark-base-secondary: oklch(10% 0 0);
+  --light-base-primary: oklch(95% 0 0);
+  --light-base-secondary: oklch(98% 0 0);
+  --neutral-100: oklch(87% 0.01 60);
+  --neutral-200: oklch(84% 0.01 60);
+  --neutral-300: oklch(77% 0.01 55);
+  --neutral-400: oklch(70% 0.01 50);
+  --neutral-500: oklch(60% 0.01 45);
+  --neutral-600: oklch(43% 0.01 40);
+  --neutral-700: oklch(38% 0.01 40);
+  --neutral-800: oklch(32% 0.01 40);
+  --neutral-900: oklch(26% 0.01 40);
+  --neutral-1000: oklch(20% 0.01 40);
+
+  --color-orange-500: oklch(70.5% 0.213 47.604);
+  --color-emerald-500: oklch(69.6% 0.17 162.48);
+  --color-blue-400: oklch(70.7% 0.165 254.624);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-background: var(--light-base-secondary);
+  --color-foreground: var(--dark-base-primary);
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: var(--dark-base-primary);
+  --color-muted: var(--neutral-200);
+  --color-muted-foreground: var(--neutral-600);
+  --color-border: var(--neutral-200);
+  --color-input: var(--neutral-200);
+  --color-ring: var(--accent-100);
+  --color-primary: var(--accent-100);
+  --color-primary-foreground: oklch(100% 0 0);
+  --color-secondary: var(--neutral-100);
+  --color-secondary-foreground: var(--dark-base-primary);
+  --color-accent: var(--neutral-100);
+  --color-accent-foreground: var(--dark-base-primary);
+  --color-destructive: oklch(58% 0.22 27);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    border-color: var(--color-border);
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 }
